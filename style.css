@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.BG-FULL {
+    background-color: white;
+    min-height: 100vh;
+    background-size: cover;
+    font-family: Bree Serif;
+    text-align: center;
+}
+
+#img {
+    height: 250px;
+}
+
+.Main-head {
+    color: #183b56;
+}
+
+.main-para {
+    color: #616e7c;
+}
+
+.img-small {
+    height: 120px;
+    margin: 14px;
+}
+
+.bg-tech {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/advanced-technologies-img.png');
+    min-height: 100vh;
+    width: 100vw;
+    background-size: cover;
+}
+
+.card-bottom {
+    background-color: white;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    padding: 25px;
+}
+
+.Head-Tech {
+    color: #5752ab;
+    font-family: Bee Serif;
+}
+
+.para-Tech {
+    color: #323f4b;
+    font-family: Roboto;
+    font-weight: bold;
+}
+
+
+.bg-image-News {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/newsbg.png');
+    height: 100vh;
+    background-size: cover;
+}
+
+.card-news {
+    background-color: #ffffff;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    font-family: Roboto;
+    padding-left: 19px;
+}
+
+.para-News {
+    font-size: 15px;
+    color: #7b8794;
+}
+
+.head-news {
+    color: #323f4b;
+    font-size: 23px;
+    margin-bottom: 21px;
+    padding-top: 20px;
+
+}
+
+.head-ib {
+    font-size: 26px;
+}
+
+.button-news {
+    background-color: #323f4b;
+    color: #ffffff;
+    border-radius: 10px;
+    border-width: 0px;
+    margin-left: 20px;
+    padding: 12px;
+}
+
+.button-news-back {
+    border-radius: 10px;
+    border-width: 0px;
+    margin-left: 20px;
+    padding: 12px;
+}
+
+
+
+
+.bg-image-meal {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/foodbg.png');
+    height: 100vh;
+    background-size: cover;
+}
+
+.bg-color-card {
+    background-color: #f6c56e;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    padding: 13px;
+    color: #323f4b;
+}
+
+.head-meal {
+    font-family: Bree Serif;
+}
+
+.meal-button {
+    border-radius: 10px;
+    padding: 10px;
+    font-family: Roboto;
+    border-right-width: 20px;
+    border-left-width: 20px;
+    font-size: 15px;
+}
+
+.para-meal {
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+.diwali-top-section {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-bg.png");
+    height: 30vh;
+    background-size: cover;
+}
+
+.diwali-top-section-heading {
+    color: white;
+    font-family: "Caveat";
+    font-size: 36px;
+    width: 200px;
+    padding: 20px;
+}
+
+.diwali-bottom-section {
+    text-align: center;
+    background-color: #e6f6ff;
+    padding: 15px;
+}
+
+.diwali-card-item {
+    text-align: center;
+    background-color: white;
+    width: 140px;
+    border-radius: 9px;
+    padding: 16px;
+    margin: 15px;
+}
+
+.diwali-card-image {
+    height: 64px;
+    width: 64px;
+}
+
+.diwali-card-name {
+    color: #616e7c;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.diwali-card-price {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 500;
+}
